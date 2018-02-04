@@ -4,9 +4,8 @@ Appendix 1: All HDD Samples
 This is a list of all tested HDD samples and their ratings. See more info on
 reliability test in the README. See SSD samples rating in the Appendix 2.
 
-+-----------+--------------------+--------+--------------+-------+-------+--------+
 | MFG       | Model              | Size   | Serial (MD5) | Days  | Err   | Rating |
-+-----------+--------------------+--------+--------------+-------+-------+--------+
+|-----------|--------------------|--------|--------------|-------|-------|--------|
 | Samsung   | SV1021H            | 10 GB  | 71725ABA578F | 5713  | 0     | 15.65  |
 | WDC       | WD1600JB-00REA0    | 160 GB | F5D3412A389D | 3416  | 0     | 9.36   |
 | WDC       | WD2500JB-98GVA0    | 250 GB | 28BA71B551EF | 3354  | 0     | 9.19   |
@@ -16012,4 +16011,3 @@ reliability test in the README. See SSD samples rating in the Appendix 2.
 | Hitachi   | HTS721060G9AT00    | 60 GB  | 5BD77F0D7BD8 | 0     | 37    | 0.00   |
 | HGST      | HTS545050A7E680    | 500 GB | 2DA8F22E7C3F | 0     | 1012  | 0.00   |
 | HGST      | HTS725050A7E630    | 500 GB | D8202C9A892B | 0     | 1012  | 0.00   |
-+-----------+--------------------+--------+--------------+-------+-------+--------+
