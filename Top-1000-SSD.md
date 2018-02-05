@@ -1,7 +1,7 @@
 Appendix 4: Top 1000 SSD Models
 ===============================
 
-See more info on reliability test in the README.
+See more info on reliability test in the [README](https://github.com/linuxhw/SMART).
 
 Please take all columns into account when reading the table. Pay attention on the
 number of tested samples and power-on days. Simultaneous high values of both rating
