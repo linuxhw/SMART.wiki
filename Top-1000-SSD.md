@@ -17,9 +17,9 @@ Rating — avg. rating per sample.
 | Toshiba   | THNS064GG2BNAA     | 64 GB  | 2       | 1079  | 0     | 2.96   |
 | OCZ       | VERTEX2 3.5        | 120 GB | 1       | 1040  | 0     | 2.85   |
 | Kingston  | SVP100S296G        | 96 GB  | 1       | 918   | 0     | 2.52   |
-| Samsung   | SSD PM800 2.5-inch | 256 GB | 1       | 871   | 0     | 2.39   |
+| Samsung   | SSD PM800 2.5"     | 256 GB | 1       | 871   | 0     | 2.39   |
 | OCZ       | VERTEX2            | 40 GB  | 1       | 849   | 0     | 2.33   |
-| SandForce | DENRSTE251M45-0... | 100 GB | 1       | 797   | 0     | 2.18   |
+| OCZ       | DENRSTE251M45-0... | 100 GB | 1       | 797   | 0     | 2.18   |
 | OCZ       | VERTEX PLUS R2     | 247 GB | 1       | 797   | 0     | 2.18   |
 | Micron    | MTFDDAT128MAM-1J2  | 128 GB | 1       | 783   | 0     | 2.15   |
 | Corsair   | Force GS           | 90 GB  | 1       | 776   | 0     | 2.13   |
@@ -36,7 +36,7 @@ Rating — avg. rating per sample.
 | Samsung   | SSD 830 Series     | 512 GB | 1       | 599   | 0     | 1.64   |
 | Kingston  | SKC300S37A480G     | 480 GB | 1       | 597   | 0     | 1.64   |
 | OCZ       | NOCTI              | 60 GB  | 1       | 596   | 0     | 1.64   |
-| SandForce | DENCSTE351M16-0... | 240 GB | 1       | 585   | 0     | 1.60   |
+| OCZ       | DENCSTE351M16-0... | 240 GB | 1       | 585   | 0     | 1.60   |
 | Corsair   | Force 3 SSD        | 120 GB | 8       | 704   | 89    | 1.58   |
 | Crucial   | M4-CT064M4SSD2     | 64 GB  | 7       | 567   | 0     | 1.55   |
 | Samsung   | MZMPC128HBFU-000L1 | 128 GB | 1       | 559   | 0     | 1.53   |
@@ -49,7 +49,7 @@ Rating — avg. rating per sample.
 | Toshiba   | THNSFC256GAMJ      | 256 GB | 1       | 512   | 0     | 1.40   |
 | OCZ       | VERTEX2            | 60 GB  | 2       | 511   | 0     | 1.40   |
 | Samsung   | MZ7PC128HAFU-000   | 128 GB | 1       | 504   | 0     | 1.38   |
-| SandForce | D2RSTK251E14-0400  | 400 GB | 1       | 502   | 0     | 1.38   |
+| OCZ       | D2RSTK251E14-0400  | 400 GB | 1       | 502   | 0     | 1.38   |
 | Samsung   | SSD 840 EVO        | 1 TB   | 2       | 494   | 0     | 1.35   |
 | Crucial   | M4-CT128M4SSD2     | 128 GB | 12      | 521   | 85    | 1.35   |
 | Transcend | TS128GSSD320       | 128 GB | 1       | 493   | 0     | 1.35   |
@@ -123,7 +123,7 @@ Rating — avg. rating per sample.
 | Crucial   | C300-CTFDDAC064MAG | 64 GB  | 1       | 306   | 0     | 0.84   |
 | Kingston  | SVP200S3240G       | 240 GB | 2       | 304   | 0     | 0.83   |
 | Toshiba   | THNSNC128GBSJ      | 128 GB | 1       | 303   | 0     | 0.83   |
-| Samsung   | SSD PM830 2.5-i... | 128 GB | 1       | 302   | 0     | 0.83   |
+| Samsung   | SSD PM830 2.5" 7mm | 128 GB | 1       | 302   | 0     | 0.83   |
 | OCZ       | AGILITY2           | 60 GB  | 2       | 302   | 0     | 0.83   |
 | Mushkin   | MKNSSDAT240GB-DX   | 240 GB | 1       | 299   | 0     | 0.82   |
 | China     | SATA SSD           | 128 GB | 2       | 298   | 0     | 0.82   |
@@ -297,7 +297,7 @@ Rating — avg. rating per sample.
 | SanDisk   | SDSSDHII240G       | 240 GB | 6       | 95    | 0     | 0.26   |
 | SanDisk   | SDSSDHII120G       | 120 GB | 12      | 95    | 0     | 0.26   |
 | SanDisk   | SSD U100           | 256 GB | 1       | 94    | 0     | 0.26   |
-| Samsung   | SSD PM830 2.5-i... | 256 GB | 1       | 94    | 0     | 0.26   |
+| Samsung   | SSD PM830 2.5" 7mm | 256 GB | 1       | 94    | 0     | 0.26   |
 | Transcend | TS256GMTS800       | 256 GB | 1       | 93    | 0     | 0.26   |
 | SanDisk   | Ultra II           | 480 GB | 2       | 90    | 0     | 0.25   |
 | Patriot   | Blast              | 240 GB | 3       | 87    | 0     | 0.24   |
