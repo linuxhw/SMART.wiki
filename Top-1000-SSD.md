@@ -38,7 +38,9 @@ Rating — avg. rating per sample.
 | OCZ       | NOCTI              | 60 GB  | 1       | 596   | 0     | 1.64   |
 | OCZ       | DENCSTE351M16-0... | 240 GB | 1       | 585   | 0     | 1.60   |
 | Corsair   | Force 3 SSD        | 120 GB | 8       | 704   | 89    | 1.58   |
+| OCZ       | VERTEX2            | 120 GB | 2       | 568   | 0     | 1.56   |
 | Crucial   | M4-CT064M4SSD2     | 64 GB  | 7       | 567   | 0     | 1.55   |
+| OCZ       | REVODRIVE3         | 60 GB  | 4       | 564   | 0     | 1.55   |
 | Samsung   | MZMPC128HBFU-000L1 | 128 GB | 1       | 559   | 0     | 1.53   |
 | Kingston  | SVP200S360G        | 60 GB  | 4       | 550   | 0     | 1.51   |
 | Toshiba   | THNSNH128GCST      | 128 GB | 1       | 549   | 0     | 1.51   |
@@ -75,17 +77,17 @@ Rating — avg. rating per sample.
 | Corsair   | CSSD-F60GB2        | 60 GB  | 1       | 420   | 0     | 1.15   |
 | Kingston  | SKC380S360G        | 60 GB  | 1       | 420   | 0     | 1.15   |
 | OCZ       | SOLID3             | 120 GB | 1       | 418   | 0     | 1.15   |
+| Samsung   | SSD 830 Series     | 64 GB  | 3       | 417   | 0     | 1.14   |
 | Apple     | SSD TS128C         | 121 GB | 1       | 416   | 0     | 1.14   |
 | Samsung   | MMCRE28G5MXP-0VBH1 | 128 GB | 1       | 402   | 0     | 1.10   |
 | SanDisk   | SDSSDXP240G        | 240 GB | 2       | 398   | 0     | 1.09   |
+| OCZ       | AGILITY3           | 64 GB  | 2       | 396   | 0     | 1.09   |
 | Toshiba   | THNSNH060GBST      | 60 GB  | 2       | 396   | 0     | 1.09   |
-| OCZ       | VERTEX2            | 120 GB | 1       | 393   | 0     | 1.08   |
 | Kingston  | SNV425S264GB       | 64 GB  | 1       | 386   | 0     | 1.06   |
 | Samsung   | MZ7TD256HAFV-000L9 | 256 GB | 1       | 385   | 0     | 1.06   |
-| OCZ       | AGILITY3           | 64 GB  | 1       | 383   | 0     | 1.05   |
 | Samsung   | MMCRE28GFMXP-MVB   | 128 GB | 2       | 383   | 0     | 1.05   |
 | Samsung   | MZ7TE128HMGR-00000 | 128 GB | 2       | 382   | 0     | 1.05   |
-| Samsung   | SSD 830 Series     | 64 GB  | 2       | 379   | 0     | 1.04   |
+| KingSpec  | SPK-SF12-M120      | 120 GB | 1       | 373   | 0     | 1.02   |
 | Intel     | SSDSA2CW120G3      | 120 GB | 3       | 372   | 0     | 1.02   |
 | Samsung   | MZMPC032HBCD-00000 | 32 GB  | 5       | 372   | 0     | 1.02   |
 | Samsung   | MZMPC032HBCD-000H1 | 32 GB  | 2       | 371   | 0     | 1.02   |
@@ -98,7 +100,6 @@ Rating — avg. rating per sample.
 | Kingston  | SVP200S37A60G      | 60 GB  | 5       | 360   | 0     | 0.99   |
 | China     | SSD                | 60 GB  | 2       | 366   | 1     | 0.99   |
 | KingShare | 230120SSD          | 128 GB | 1       | 358   | 0     | 0.98   |
-| OCZ       | REVODRIVE3         | 60 GB  | 2       | 357   | 0     | 0.98   |
 | SanDisk   | SDSSDH2128G        | 128 GB | 1       | 356   | 0     | 0.98   |
 | Samsung   | MZRPA128HMCD-000SO | 64 GB  | 4       | 354   | 0     | 0.97   |
 | KingSpec  | KSD-SA25.5-016MJ   | 16 GB  | 1       | 353   | 0     | 0.97   |
@@ -140,6 +141,7 @@ Rating — avg. rating per sample.
 | Samsung   | MZMPA024HMCD-000L1 | 24 GB  | 1       | 283   | 0     | 0.78   |
 | Apacer    | AST680S            | 128 GB | 1       | 280   | 0     | 0.77   |
 | OCZ       | VERTEX             | 64 GB  | 1       | 280   | 0     | 0.77   |
+| Kingston  | SH103S3120G        | 120 GB | 28      | 279   | 0     | 0.77   |
 | Kingston  | SMS100S232G        | 32 GB  | 1       | 279   | 0     | 0.76   |
 | Crucial   | M4-CT256M4SSD2     | 256 GB | 1       | 278   | 0     | 0.76   |
 | Corsair   | Force 3 SSD        | 90 GB  | 4       | 276   | 0     | 0.76   |
@@ -147,11 +149,9 @@ Rating — avg. rating per sample.
 | Samsung   | SSD 830 Series     | 128 GB | 6       | 271   | 0     | 0.74   |
 | Intel     | SSDSC2MH120A2      | 120 GB | 1       | 270   | 0     | 0.74   |
 | Smartbuy  | SSD                | 60 GB  | 3       | 266   | 0     | 0.73   |
-| Kingston  | SH103S3120G        | 120 GB | 27      | 266   | 0     | 0.73   |
 | Plextor   | PX-256M5Pro        | 256 GB | 3       | 262   | 0     | 0.72   |
 | Apacer    | A7202              | 64 GB  | 1       | 262   | 0     | 0.72   |
 | Samsung   | SSD PM830 mSATA    | 128 GB | 1       | 261   | 0     | 0.72   |
-| Kingston  | SV100S264G         | 64 GB  | 5       | 446   | 4     | 0.71   |
 | Goodram   | C40                | 120 GB | 3       | 259   | 0     | 0.71   |
 | Intel     | SSDSA2M080G2GC     | 80 GB  | 4       | 587   | 4     | 0.71   |
 | Samsung   | MMCQE28GFMUP-MVA   | 128 GB | 2       | 298   | 13    | 0.71   |
@@ -170,18 +170,20 @@ Rating — avg. rating per sample.
 | OCZ       | VERTEX PLUS R2     | 123 GB | 2       | 233   | 0     | 0.64   |
 | ADATA     | SP900              | 256 GB | 5       | 233   | 0     | 0.64   |
 | Plextor   | PX-64M3            | 64 GB  | 3       | 408   | 346   | 0.64   |
-| OCZ       | VECTOR150          | 120 GB | 5       | 232   | 0     | 0.64   |
 | Kingston  | SM2280S3120G       | 120 GB | 3       | 230   | 0     | 0.63   |
 | Corsair   | Force GS           | 128 GB | 13      | 228   | 0     | 0.63   |
 | China     | SATA SSD           | 20 GB  | 5       | 292   | 2     | 0.63   |
 | Kingston  | SVP200S37A120G     | 120 GB | 5       | 316   | 215   | 0.63   |
 | Corsair   | Force 3 SSD        | 480 GB | 1       | 226   | 0     | 0.62   |
-| Samsung   | SSD 840 EVO        | 250 GB | 17      | 231   | 60    | 0.62   |
 | Crucial   | CT960M500SSD1      | 960 GB | 3       | 428   | 686   | 0.62   |
 | SanDisk   | SDSSDHP128G        | 128 GB | 16      | 224   | 0     | 0.62   |
 | Samsung   | SSD 840 EVO        | 120 GB | 32      | 224   | 0     | 0.62   |
+| OCZ       | OCTANE S2          | 64 GB  | 1       | 224   | 0     | 0.61   |
 | Kingston  | SV300S37A60G       | 60 GB  | 79      | 222   | 1     | 0.60   |
+| OCZ       | VECTOR150          | 120 GB | 6       | 219   | 0     | 0.60   |
+| Samsung   | SSD 840 EVO        | 250 GB | 18      | 224   | 57    | 0.60   |
 | Samsung   | MMDPE56GFDXP-MVB   | 256 GB | 1       | 218   | 0     | 0.60   |
+| Kingston  | SV100S264G         | 64 GB  | 6       | 380   | 4     | 0.60   |
 | Samsung   | SSD 840 Series     | 250 GB | 6       | 214   | 0     | 0.59   |
 | Goodram   | C50                | 60 GB  | 2       | 213   | 0     | 0.59   |
 | Toshiba   | THNSNJ128GCST      | 128 GB | 3       | 208   | 0     | 0.57   |
@@ -201,6 +203,7 @@ Rating — avg. rating per sample.
 | Toshiba   | THNSNJ128GCSU      | 128 GB | 2       | 194   | 0     | 0.53   |
 | Kingston  | SV100S2128G        | 128 GB | 2       | 359   | 2     | 0.52   |
 | Samsung   | SG9MSM6D024GPM00   | 22 GB  | 1       | 188   | 0     | 0.52   |
+| Toshiba   | THNSNH128GMCT      | 128 GB | 2       | 186   | 0     | 0.51   |
 | Intel     | SSDSC2CT080A4      | 80 GB  | 1       | 186   | 0     | 0.51   |
 | Smartbuy  | mSata              | 64 GB  | 1       | 186   | 0     | 0.51   |
 | Crucial   | CT525MX300SSD1     | 525 GB | 1       | 185   | 0     | 0.51   |
@@ -231,28 +234,26 @@ Rating — avg. rating per sample.
 | Samsung   | MZNTY128HDHP-000L1 | 128 GB | 1       | 153   | 0     | 0.42   |
 | Plextor   | PX-256S2C          | 256 GB | 2       | 153   | 0     | 0.42   |
 | Samsung   | SSD 840 EVO 500... | 500 GB | 1       | 152   | 0     | 0.42   |
-| ADATA     | SSD S511           | 60 GB  | 2       | 491   | 509   | 0.41   |
 | Intel     | SSDSC2BW180A3L     | 180 GB | 1       | 149   | 0     | 0.41   |
-| Kingston  | SV300S37A120G      | 120 GB | 198     | 163   | 19    | 0.40   |
 | Toshiba   | THNSNJ256GCSU      | 256 GB | 2       | 144   | 0     | 0.40   |
 | Intel     | SSDSC2BB120G4      | 120 GB | 1       | 143   | 0     | 0.39   |
+| Kingston  | SV300S37A120G      | 120 GB | 199     | 164   | 24    | 0.39   |
 | QUMO      | SSD                | 60 GB  | 1       | 143   | 0     | 0.39   |
 | KingSpec  | KSD-SA25.5-064MJ   | 64 GB  | 1       | 141   | 0     | 0.39   |
 | Intel     | SSDSA2CW080G3      | 80 GB  | 4       | 139   | 0     | 0.38   |
 | ADATA     | SX930              | 120 GB | 1       | 138   | 0     | 0.38   |
 | China     | SATA SSD           | 64 GB  | 2       | 138   | 0     | 0.38   |
 | Intel     | SSDSC2BB080G4      | 80 GB  | 1       | 135   | 0     | 0.37   |
-| Smartbuy  | SSD                | 120 GB | 28      | 133   | 0     | 0.37   |
-| SanDisk   | SDSSDXPS240G       | 240 GB | 2       | 133   | 0     | 0.37   |
 | ADATA     | SP600              | 32 GB  | 3       | 132   | 0     | 0.36   |
-| SPCC      | SSD                | 60 GB  | 43      | 149   | 72    | 0.36   |
 | SanDisk   | SDSSDP064G         | 63 GB  | 4       | 171   | 256   | 0.36   |
 | Samsung   | SSD 850 EVO        | 120 GB | 28      | 130   | 0     | 0.36   |
 | Intel     | SSDSA2M040G2GC     | 40 GB  | 1       | 908   | 6     | 0.36   |
+| SPCC      | SSD                | 60 GB  | 44      | 146   | 70    | 0.36   |
 | Plextor   | PX-128M7VC         | 128 GB | 5       | 129   | 0     | 0.35   |
 | SanDisk   | SDSSDHP256G        | 256 GB | 5       | 129   | 0     | 0.35   |
 | Transcend | TS64GMSA370        | 64 GB  | 1       | 127   | 0     | 0.35   |
 | OCZ       | VECTOR150          | 240 GB | 2       | 127   | 0     | 0.35   |
+| Smartbuy  | SSD                | 120 GB | 30      | 125   | 0     | 0.35   |
 | Chiprex   | S10T3120GB         | 120 GB | 1       | 125   | 0     | 0.34   |
 | KingFast  | SSD                | 29 GB  | 1       | 125   | 0     | 0.34   |
 | Kingston  | SH103S3240G        | 240 GB | 9       | 277   | 237   | 0.34   |
@@ -260,9 +261,11 @@ Rating — avg. rating per sample.
 | Corsair   | Neutron GTX SSD    | 240 GB | 3       | 165   | 98    | 0.33   |
 | Samsung   | SSD 850 EVO        | 500 GB | 21      | 120   | 0     | 0.33   |
 | ADATA     | SSD SX900 512GB... | 512 GB | 1       | 120   | 0     | 0.33   |
+| Samsung   | SSD 850 PRO        | 256 GB | 20      | 118   | 0     | 0.32   |
 | OCZ       | TRION100           | 120 GB | 2       | 121   | 1     | 0.32   |
 | Transcend | TS128GSSD340       | 128 GB | 3       | 117   | 0     | 0.32   |
 | Crucial   | CT120M500SSD1      | 120 GB | 6       | 230   | 7     | 0.32   |
+| Plextor   | PX-128M5S          | 128 GB | 33      | 116   | 0     | 0.32   |
 | OCZ       | VERTEX4            | 64 GB  | 4       | 118   | 1     | 0.32   |
 | Corsair   | Force LE SSD       | 120 GB | 2       | 114   | 0     | 0.31   |
 | OCZ       | D2CSTK181M11-0180  | 180 GB | 3       | 114   | 0     | 0.31   |
@@ -272,9 +275,9 @@ Rating — avg. rating per sample.
 | SanDisk   | SSD i100           | 24 GB  | 9       | 111   | 0     | 0.31   |
 | OCZ       | VERTEX3            | 128 GB | 1       | 111   | 0     | 0.31   |
 | Samsung   | MZNTD128HAGM-00000 | 128 GB | 1       | 110   | 0     | 0.30   |
+| Samsung   | SSD 850 EVO M.2    | 500 GB | 5       | 110   | 0     | 0.30   |
 | OCZ       | ARC100             | 120 GB | 7       | 109   | 0     | 0.30   |
 | Corsair   | Force LS SSD       | 120 GB | 7       | 160   | 433   | 0.30   |
-| Plextor   | PX-128M5S          | 128 GB | 32      | 105   | 0     | 0.29   |
 | OCZ       | ARC100             | 240 GB | 3       | 105   | 0     | 0.29   |
 | Intel     | SSDMCEAC180B3      | 180 GB | 2       | 104   | 0     | 0.29   |
 | Samsung   | MZ7PD256HCGM-000H7 | 256 GB | 1       | 104   | 0     | 0.29   |
@@ -286,7 +289,7 @@ Rating — avg. rating per sample.
 | KingFast  | SSD                | 30 GB  | 1       | 102   | 0     | 0.28   |
 | Samsung   | MZMTD128HAFV-000L1 | 128 GB | 5       | 107   | 29    | 0.28   |
 | TEAM      | L3 EVO SSD         | 120 GB | 1       | 101   | 0     | 0.28   |
-| Samsung   | SSD 850 PRO        | 256 GB | 19      | 100   | 0     | 0.27   |
+| ADATA     | SSD S511           | 60 GB  | 3       | 430   | 679   | 0.27   |
 | Samsung   | SSD 840 EVO 250... | 250 GB | 2       | 99    | 0     | 0.27   |
 | SanDisk   | SSD U100           | 16 GB  | 1       | 99    | 0     | 0.27   |
 | ADATA     | SP310              | 128 GB | 1       | 99    | 0     | 0.27   |
@@ -301,6 +304,7 @@ Rating — avg. rating per sample.
 | Samsung   | SSD PM830 2.5" 7mm | 256 GB | 1       | 94    | 0     | 0.26   |
 | Transcend | TS256GMTS800       | 256 GB | 1       | 93    | 0     | 0.26   |
 | SanDisk   | Ultra II           | 480 GB | 2       | 90    | 0     | 0.25   |
+| SanDisk   | SDSSDXPS240G       | 240 GB | 3       | 99    | 345   | 0.24   |
 | Patriot   | Blast              | 240 GB | 3       | 87    | 0     | 0.24   |
 | Lite-On   | PH2-CJ120          | 120 GB | 1       | 87    | 0     | 0.24   |
 | China     | 64GB SSD           | 64 GB  | 5       | 86    | 0     | 0.24   |
@@ -331,8 +335,9 @@ Rating — avg. rating per sample.
 | Intel     | SSDSC2BW240A4      | 240 GB | 7       | 74    | 0     | 0.20   |
 | Smartbuy  | mSata              | 256 GB | 1       | 73    | 0     | 0.20   |
 | Plextor   | PX-128M5Pro        | 128 GB | 36      | 72    | 0     | 0.20   |
-| Samsung   | SSD 650            | 120 GB | 3       | 70    | 0     | 0.19   |
 | Kingston  | SS200S330G         | 30 GB  | 1       | 70    | 0     | 0.19   |
+| Samsung   | SSD 650            | 120 GB | 3       | 70    | 0     | 0.19   |
+| Patriot   | Spark              | 128 GB | 3       | 70    | 0     | 0.19   |
 | Lite-On   | L8H-256V2G-HP      | 256 GB | 1       | 69    | 0     | 0.19   |
 | Samsung   | SSD 850 EVO        | 250 GB | 45      | 69    | 0     | 0.19   |
 | SanDisk   | PLUS               | 480 GB | 2       | 68    | 0     | 0.19   |
@@ -362,13 +367,14 @@ Rating — avg. rating per sample.
 | OCZ       | VERTEX460A         | 240 GB | 2       | 58    | 0     | 0.16   |
 | OCZ       | VERTEX2            | 180 GB | 1       | 58    | 0     | 0.16   |
 | Transcend | TS256GSSD340       | 256 GB | 2       | 58    | 0     | 0.16   |
+| Plextor   | PX-128M6S          | 128 GB | 20      | 64    | 56    | 0.16   |
 | Kingston  | SM2280S3G2240G     | 240 GB | 1       | 57    | 0     | 0.16   |
 | SanDisk   | SSD U100           | 128 GB | 5       | 148   | 39    | 0.15   |
 | Radeon    | R7                 | 120 GB | 1       | 56    | 0     | 0.15   |
 | Transcend | TS64GSSD340        | 64 GB  | 1       | 54    | 0     | 0.15   |
 | Samsung   | SSD 850 EVO mSATA  | 250 GB | 1       | 53    | 0     | 0.15   |
 | Samsung   | SSD 850 EVO        | 1 TB   | 6       | 53    | 0     | 0.15   |
-| Toshiba   | TR150              | 240 GB | 6       | 53    | 0     | 0.15   |
+| Toshiba   | TR150              | 240 GB | 7       | 53    | 0     | 0.15   |
 | Samsung   | MZMPC128HBFU-000MV | 128 GB | 1       | 53    | 0     | 0.15   |
 | SanDisk   | SSD U100           | 24 GB  | 13      | 63    | 22    | 0.15   |
 | Crucial   | CT240M500SSD1      | 240 GB | 7       | 141   | 310   | 0.14   |
@@ -386,13 +392,13 @@ Rating — avg. rating per sample.
 | Corsair   | Neutron GTX SSD    | 480 GB | 1       | 49    | 0     | 0.14   |
 | OCZ       | VERTEX460          | 240 GB | 1       | 49    | 0     | 0.14   |
 | SanDisk   | SD8SB8U256G1122    | 256 GB | 1       | 48    | 0     | 0.13   |
-| Hynix     | HFS128G32MND-3212A | 128 GB | 1       | 48    | 0     | 0.13   |
-| Plextor   | PX-128M6S          | 128 GB | 19      | 54    | 59    | 0.13   |
+| SK hynix  | HFS128G32MND-3212A | 128 GB | 1       | 48    | 0     | 0.13   |
 | Corsair   | Force LS SSD       | 60 GB  | 12      | 148   | 250   | 0.13   |
 | WDC       | WDS250G1B0B-00AS40 | 250 GB | 1       | 47    | 0     | 0.13   |
 | Intenso   | SSD                | 128 GB | 1       | 93    | 1     | 0.13   |
 | Samsung   | SSD 850 PRO        | 512 GB | 5       | 205   | 207   | 0.13   |
 | Samsung   | MZMTD128HAFV-000   | 128 GB | 3       | 46    | 0     | 0.13   |
+| Kingston  | SUV400S37120G      | 120 GB | 20      | 60    | 16    | 0.13   |
 | SanDisk   | SD5SF2032G1010E    | 32 GB  | 1       | 45    | 0     | 0.13   |
 | Kingston  | RBU-SC152S37128GG2 | 128 GB | 1       | 45    | 0     | 0.12   |
 | Kingston  | SUV400S37240G      | 240 GB | 21      | 50    | 50    | 0.12   |
@@ -402,17 +408,16 @@ Rating — avg. rating per sample.
 | SPCC      | SSD                | 240 GB | 16      | 76    | 445   | 0.12   |
 | Samsung   | MZ7TE256HMHP-000L7 | 256 GB | 1       | 42    | 0     | 0.12   |
 | China     | 240GB SSD          | 240 GB | 1       | 41    | 0     | 0.11   |
-| Kingston  | SUV400S37120G      | 120 GB | 19      | 55    | 17    | 0.11   |
 | Samsung   | MZNLF128HCHP-00004 | 128 GB | 1       | 40    | 0     | 0.11   |
 | Kingston  | SHSS37A240G        | 240 GB | 8       | 39    | 0     | 0.11   |
 | ADATA     | SP610              | 128 GB | 1       | 39    | 0     | 0.11   |
 | Plextor   | PX-256M6S          | 256 GB | 7       | 44    | 145   | 0.11   |
-| Patriot   | Spark              | 128 GB | 2       | 38    | 0     | 0.11   |
 | SanDisk   | SD6SB1M128G1022I   | 128 GB | 2       | 37    | 0     | 0.10   |
 | Crucial   | CT1024MX200SSD1    | 1 TB   | 1       | 37    | 0     | 0.10   |
 | Toshiba   | VX500              | 256 GB | 1       | 37    | 0     | 0.10   |
 | Micron    | MTFDDAK512MAY-1... | 512 GB | 1       | 624   | 16    | 0.10   |
 | Intel     | SSDSA1M080G2HP     | 80 GB  | 1       | 476   | 12    | 0.10   |
+| SK hynix  | HFS128G39TND-N210A | 128 GB | 2       | 36    | 0     | 0.10   |
 | Patriot   | Blaze              | 60 GB  | 2       | 36    | 0     | 0.10   |
 | Kingston  | SHFS37A240G        | 240 GB | 10      | 69    | 712   | 0.10   |
 | Samsung   | SSD 750 EVO        | 250 GB | 12      | 34    | 0     | 0.10   |
@@ -427,7 +432,7 @@ Rating — avg. rating per sample.
 | Samsung   | MZMTD128HAFV-000H1 | 128 GB | 1       | 32    | 0     | 0.09   |
 | Micron    | C400-MTFDDAK256MAM | 256 GB | 1       | 32    | 0     | 0.09   |
 | Toshiba   | THNSNB062GMCJ      | 62 GB  | 1       | 32    | 0     | 0.09   |
-| OCZ       | VERTEX4 79.9GB     | 79 GB  | 1       | 126   | 3     | 0.09   |
+| OCZ       | VERTEX4            | 79 GB  | 1       | 126   | 3     | 0.09   |
 | Intel     | SSDSC2BW480A4      | 480 GB | 1       | 30    | 0     | 0.08   |
 | Toshiba   | VT180              | 480 GB | 1       | 30    | 0     | 0.08   |
 | SanDisk   | SSD i100           | 32 GB  | 2       | 30    | 0     | 0.08   |
@@ -445,6 +450,7 @@ Rating — avg. rating per sample.
 | AMD       | R3S60GBSM          | 60 GB  | 1       | 27    | 0     | 0.08   |
 | Intel     | SSDSA1M160G2HP     | 160 GB | 3       | 73    | 4     | 0.08   |
 | KingSpec  | CHA-M2B7-M256      | 256 GB | 2       | 27    | 0     | 0.07   |
+| Kingston  | SA400S37120G       | 120 GB | 3       | 26    | 0     | 0.07   |
 | ADATA     | SP900              | 512 GB | 2       | 26    | 0     | 0.07   |
 | KingDian  | S180               | 60 GB  | 8       | 25    | 0     | 0.07   |
 | Goodram   | SSD                | 120 GB | 4       | 25    | 0     | 0.07   |
@@ -457,17 +463,19 @@ Rating — avg. rating per sample.
 | Plextor   | PX-128M6Pro        | 128 GB | 7       | 23    | 0     | 0.07   |
 | Intel     | SSDSA2BW160G3H     | 160 GB | 2       | 98    | 4     | 0.06   |
 | Patriot   | Spark              | 256 GB | 1       | 23    | 0     | 0.06   |
+| SanDisk   | SDSSDA240G         | 240 GB | 17      | 23    | 0     | 0.06   |
 | Intel     | SSDSCKKW240H6      | 240 GB | 1       | 46    | 1     | 0.06   |
 | Kingston  | SV300S37A480G      | 480 GB | 5       | 34    | 202   | 0.06   |
 | Toshiba   | THNSNS060GBSP      | 60 GB  | 1       | 22    | 0     | 0.06   |
 | Plextor   | PX-128M6V          | 128 GB | 1       | 22    | 0     | 0.06   |
 | Kingston  | SKC300S37A180G     | 180 GB | 2       | 166   | 1025  | 0.06   |
-| Toshiba   | THNSNH128GMCT      | 128 GB | 1       | 22    | 0     | 0.06   |
 | Intel     | SSDSC2BW180A3H     | 180 GB | 1       | 22    | 0     | 0.06   |
 | SanDisk   | SDSA5DK-016G-1006  | 16 GB  | 1       | 22    | 0     | 0.06   |
+| Plextor   | PX-256M6M          | 256 GB | 3       | 29    | 1     | 0.06   |
 | WDC       | WDS240G1G0A-00SS50 | 240 GB | 4       | 21    | 0     | 0.06   |
 | Transcend | TS128GSSD370S      | 128 GB | 8       | 21    | 0     | 0.06   |
 | Kingston  | SKC400S37512G      | 512 GB | 1       | 21    | 0     | 0.06   |
+| KingSpec  | MT-128             | 128 GB | 3       | 20    | 0     | 0.06   |
 | Transcend | TS32GSSD370S       | 32 GB  | 3       | 20    | 0     | 0.06   |
 | Plextor   | PX-512M5Pro        | 512 GB | 1       | 20    | 0     | 0.06   |
 | SanDisk   | SDSSDH240GG25      | 240 GB | 1       | 20    | 0     | 0.06   |
@@ -498,23 +506,19 @@ Rating — avg. rating per sample.
 | OCZ       | VECTOR180          | 960 GB | 1       | 13    | 0     | 0.04   |
 | Samsung   | MZYTY128HDHP-000L2 | 128 GB | 1       | 13    | 0     | 0.04   |
 | SanDisk   | SSD U100           | 64 GB  | 2       | 13    | 0     | 0.04   |
-| SanDisk   | SDSSDA240G         | 240 GB | 15      | 12    | 0     | 0.04   |
-| SanDisk   | SDSSDA120G         | 120 GB | 16      | 12    | 0     | 0.04   |
 | Transcend | TS512GMSA370       | 512 GB | 1       | 12    | 0     | 0.03   |
+| SanDisk   | SDSSDA120G         | 120 GB | 17      | 12    | 0     | 0.03   |
 | KingDian  | S400               | 120 GB | 2       | 12    | 0     | 0.03   |
 | ADATA     | IM2S3138E-128GM-B  | 128 GB | 1       | 11    | 0     | 0.03   |
-| Kingston  | SA400S37120G       | 120 GB | 2       | 11    | 0     | 0.03   |
 | Crucial   | V4-CT128V4SSD2     | 128 GB | 1       | 11    | 0     | 0.03   |
 | ADATA     | SX300              | 128 GB | 1       | 10    | 0     | 0.03   |
 | KingSpec  | T-60               | 60 GB  | 2       | 10    | 0     | 0.03   |
 | Kingston  | SMS200S3120G       | 120 GB | 2       | 10    | 0     | 0.03   |
 | Intel     | SSDSA2CW160G3      | 160 GB | 1       | 10    | 0     | 0.03   |
-| Samsung   | SSD 850 EVO M.2    | 500 GB | 3       | 10    | 0     | 0.03   |
 | TEAM      | L5 LITE SSD        | 120 GB | 1       | 10    | 0     | 0.03   |
 | Samsung   | MZ7TE512HMHP-000L2 | 512 GB | 1       | 10    | 0     | 0.03   |
 | WDC       | WDS500G1B0A-00H9H0 | 500 GB | 1       | 10    | 0     | 0.03   |
 | LDLC      | SSD                | 128 GB | 2       | 9     | 0     | 0.03   |
-| Plextor   | PX-256M6M          | 256 GB | 2       | 21    | 2     | 0.03   |
 | Toshiba   | Q300               | 120 GB | 1       | 9     | 0     | 0.03   |
 | Crucial   | CT480M500SSD1      | 480 GB | 1       | 166   | 16    | 0.03   |
 | SPCC      | SSD162             | 240 GB | 1       | 203   | 20    | 0.03   |
@@ -597,6 +601,7 @@ Rating — avg. rating per sample.
 | Kingrich  | 64GB K9 SATA3 SSD  | 63 GB  | 1       | 2     | 0     | 0.01   |
 | Intel     | SSDSC2BP480G4      | 480 GB | 1       | 1     | 0     | 0.01   |
 | Transcend | TS32GMSA370        | 32 GB  | 1       | 1     | 0     | 0.01   |
+| Kingston  | SKC300S37A240G     | 240 GB | 2       | 1     | 0     | 0.01   |
 | China     | SSD 120G           | 120 GB | 1       | 1     | 0     | 0.01   |
 | SanDisk   | SD8SN8U512G1002    | 512 GB | 1       | 1     | 0     | 0.01   |
 | ADATA     | SU800              | 128 GB | 4       | 1     | 0     | 0.01   |
@@ -614,7 +619,6 @@ Rating — avg. rating per sample.
 | Samsung   | MZ7LF120HCHP-000L1 | 120 GB | 1       | 1     | 0     | 0.00   |
 | SK hynix  | SC210 mSATA        | 128 GB | 1       | 5     | 3     | 0.00   |
 | Plextor   | PX-256M6Pro        | 256 GB | 1       | 1     | 0     | 0.00   |
-| Kingston  | SKC300S37A240G     | 240 GB | 1       | 1     | 0     | 0.00   |
 | Plextor   | PX-512M6M          | 512 GB | 1       | 1     | 0     | 0.00   |
 | SanDisk   | SD8SNAT256G1122    | 256 GB | 1       | 1     | 0     | 0.00   |
 | KingDian  | S280-120GB         | 120 GB | 2       | 1     | 0     | 0.00   |
@@ -626,7 +630,7 @@ Rating — avg. rating per sample.
 | Samsung   | MZMTD512HAGL-000L1 | 512 GB | 1       | 107   | 97    | 0.00   |
 | KingSpec  | ACJC2M128S25       | 126 GB | 1       | 1     | 0     | 0.00   |
 | SanDisk   | SSD P4             | 64 GB  | 1       | 14    | 14    | 0.00   |
-| Hynix     | HFS060G32MNM-1010U | 60 GB  | 1       | 822   | 1016  | 0.00   |
+| SK hynix  | HFS060G32MNM-1010U | 60 GB  | 1       | 822   | 1016  | 0.00   |
 | Crucial   | CT120M500SSD3      | 120 GB | 1       | 12    | 16    | 0.00   |
 | SK hynix  | SC210 2.5 7MM      | 128 GB | 1       | 0     | 0     | 0.00   |
 | KingSpec  | MT-64              | 64 GB  | 1       | 0     | 0     | 0.00   |
@@ -640,11 +644,10 @@ Rating — avg. rating per sample.
 | Intenso   | SSD Sata III       | 247 GB | 1       | 18    | 32    | 0.00   |
 | Samsung   | MZ7TY128HDHP-000L1 | 128 GB | 1       | 0     | 0     | 0.00   |
 | SanDisk   | SD8SN8U-128G-1006  | 128 GB | 4       | 1     | 1     | 0.00   |
-| Hynix     | HFS128G38MNB-2200A | 128 GB | 2       | 41    | 120   | 0.00   |
+| SK hynix  | HFS128G38MNB-2200A | 128 GB | 2       | 41    | 120   | 0.00   |
 | QUMO      | SSD                | 480 GB | 1       | 442   | 1019  | 0.00   |
 | Gost      | SSD120             | 120 GB | 1       | 0     | 0     | 0.00   |
 | KingSpec  | MSH-256            | 253 GB | 1       | 0     | 0     | 0.00   |
-| KingSpec  | MT-128             | 128 GB | 2       | 0     | 0     | 0.00   |
 | China     | T60                | 60 GB  | 2       | 0     | 0     | 0.00   |
 | KingFast  | SSD                | 256 GB | 1       | 0     | 0     | 0.00   |
 | Micron    | 1100_MTFDDAK256TBN | 256 GB | 1       | 0     | 0     | 0.00   |
@@ -662,12 +665,12 @@ Rating — avg. rating per sample.
 | KingFast  | SSD                | 60 GB  | 1       | 0     | 1     | 0.00   |
 | Kingston  | SVP200S37A256G     | 256 GB | 1       | 309   | 1018  | 0.00   |
 | FASTDISK  | SSD 32G            | 32 GB  | 1       | 0     | 0     | 0.00   |
+| GLOWAY    | STK120GS3-S7       | 120 GB | 1       | 0     | 0     | 0.00   |
 | Lite-On   | CV1-8B512          | 512 GB | 1       | 0     | 0     | 0.00   |
 | Lite-On   | CV3-8D256-11 SATA  | 256 GB | 1       | 0     | 0     | 0.00   |
 | Patriot   | Torch LE           | 120 GB | 1       | 0     | 0     | 0.00   |
 | China     | SSD60G             | 60 GB  | 2       | 0     | 0     | 0.00   |
 | China     | SATA SSD           | 60 GB  | 1       | 0     | 0     | 0.00   |
-| Hynix     | HFS128G39TND-N210A | 128 GB | 1       | 0     | 0     | 0.00   |
 | Samsung   | MZNTY256HDHP-00000 | 256 GB | 1       | 0     | 0     | 0.00   |
 | GeIL      | ZENITH S3-120GB    | 120 GB | 1       | 245   | 1021  | 0.00   |
 | Samsung   | MZ7PA256HMDR-010H1 | 256 GB | 1       | 236   | 1040  | 0.00   |
@@ -678,8 +681,8 @@ Rating — avg. rating per sample.
 | Patriot   | Pyro SE            | 240 GB | 1       | 180   | 1016  | 0.00   |
 | China     | T120               | 120 GB | 1       | 0     | 0     | 0.00   |
 | KingDian  | S200               | 60 GB  | 1       | 0     | 0     | 0.00   |
-| Samsung   | SSD 850            | 120 GB | 1       | 0     | 0     | 0.00   |
-| China     | 80GB SSD           | 80 GB  | 1       | 0     | 0     | 0.00   |
+| Samsung   | SSD 850            | 120 GB | 2       | 0     | 0     | 0.00   |
+| China     | 80GB SSD           | 80 GB  | 2       | 0     | 0     | 0.00   |
 | FASTDISK  | FASTDISK120G       | 120 GB | 1       | 0     | 0     | 0.00   |
 | Lite-On   | LSS-16L6G-HP       | 16 GB  | 1       | 125   | 1275  | 0.00   |
 | Intel     | SSDMCEAW080A4 m... | 80 GB  | 1       | 98    | 1009  | 0.00   |
@@ -694,6 +697,7 @@ Rating — avg. rating per sample.
 | SanDisk   | SDSSDX480GG25      | 480 GB | 1       | 72    | 1090  | 0.00   |
 | MicroData | MD300 128G         | 126 GB | 1       | 41    | 666   | 0.00   |
 | Samsung   | MZMPA128HMFU-000H1 | 128 GB | 2       | 69    | 1727  | 0.00   |
+| ADATA     | SU650              | 120 GB | 1       | 0     | 0     | 0.00   |
 | Faspeed   | H5-30G             | 30 GB  | 1       | 0     | 0     | 0.00   |
 | Intel     | SSDSC2BB150G7      | 150 GB | 1       | 0     | 0     | 0.00   |
 | KingDian  | S180               | 120 GB | 1       | 0     | 0     | 0.00   |
